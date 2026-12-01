@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>MANTIS</title>
+        <item>
+            <title>0.2.17</title>
+            <pubDate>Tue, 01 Dec 2026 13:48:39 +0800</pubDate>
+            <link>https://github.com/Cassius-Chen/mantis-downloads/releases/tag/v0.2.17</link>
+            <sparkle:channel>preview</sparkle:channel>
+            <sparkle:version>0.2.17</sparkle:version>
+            <sparkle:shortVersionString>0.2.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/Cassius-Chen/mantis-downloads/releases/download/v0.2.17/MANTIS-macOS-arm64.zip" length="1276339" type="application/octet-stream" sparkle:edSignature="0Xsl/LskauEYRnue49Vw0gakIQkc1HWImMLAE2Mrw2Lr3OK22vGA3/1sAlZEJpHbKQWIrJehqXHfnwJCYbAxAA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: GMhSS8nRCxny9bBRj92QceMPswi+sqhnc29jeGUUKNjF7j7glTnObKzIlrkIVNCGUbmTcGpYW0W9f1/7oNZODw==
+length: 1292
+-->
